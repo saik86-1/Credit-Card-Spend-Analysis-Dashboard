@@ -3,8 +3,18 @@
 An interactive Power BI dashboard built to analyze customer spending behavior, transaction patterns, and category-level insights from credit card usage data.  
 This project highlights data cleaning, modeling, DAX calculations, and BI storytelling.
 
+
 ---
 
+## 📸 Dashboard Preview  
+<img width="2066" height="1152" alt="image" src="https://github.com/user-attachments/assets/5018eb09-5a74-4c1c-913e-36e56022713a" />
+
+<img width="2055" height="1162" alt="image" src="https://github.com/user-attachments/assets/dc21c9d5-f84f-4380-ad27-35bcb8cd8f4f" />
+
+<img width="2046" height="1139" alt="image" src="https://github.com/user-attachments/assets/2be8477b-954a-4e14-a7b6-cc6db3e498b5" />
+
+
+---
 ## 📊 Dashboard Features
 
 ### **1. Overview Summary**
@@ -84,17 +94,7 @@ Dataset includes anonymized credit card transaction-level attributes such as:
 - Easy-to-read KPIs with contextual visuals  
 - Fully interactive dashboard experience  
 
----
 
-## 📸 Dashboard Preview  
-<img width="2066" height="1152" alt="image" src="https://github.com/user-attachments/assets/5018eb09-5a74-4c1c-913e-36e56022713a" />
-
-<img width="2055" height="1162" alt="image" src="https://github.com/user-attachments/assets/dc21c9d5-f84f-4380-ad27-35bcb8cd8f4f" />
-
-<img width="2046" height="1139" alt="image" src="https://github.com/user-attachments/assets/2be8477b-954a-4e14-a7b6-cc6db3e498b5" />
-
-
----
 
 ## 🙌 Acknowledgments  
 Created as part of a financial analytics project to demonstrate Power BI proficiency, dashboard storytelling, and data-driven insight generation.
